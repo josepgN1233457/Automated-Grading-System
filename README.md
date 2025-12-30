@@ -57,9 +57,8 @@ AMPPS (Local development server)
 
 Tesseract OCR + pdftoppm
 
-OpenAI / Gemini / Mistral OCR
+OpenAI 
 
-n8n (Docker-based workflow automation)
 
 GitHub (Version control)
 
