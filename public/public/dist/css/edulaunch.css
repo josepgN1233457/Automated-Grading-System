@@ -1,0 +1,424 @@
+/* =====================================================
+   EduLaunch – Clean CYAN UI
+===================================================== */
+:root{
+  --cyan:#06b6d4;
+  --cyan-dark:#0891b2;
+  --cyan-soft:#ecfeff;
+  --bg:#f8fafc;
+  --text:#0f172a;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins,sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  padding-top:70px; /* same as header height */
+
+}
+
+.container{
+  width:90%;
+  max-width:1200px;
+  margin:auto;
+}
+
+.section{
+  padding:80px 0;
+}
+
+.section-title{
+  text-align:center;
+  font-size:2rem;
+  margin-bottom:50px;
+}
+/* ===============================
+   NAVBAR FIX (IMPORTANT)
+================================ */
+.site-header{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  background:#fff;
+  z-index:2000; /* higher than swiper */
+  box-shadow:0 4px 20px rgba(0,0,0,.06);
+}
+
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  height:70px;
+}
+
+.main-nav ul{
+  list-style:none;
+  display:flex;
+  gap:24px;
+}
+
+.main-nav a{
+  text-decoration:none;
+  color:#0f172a;
+  font-weight:500;
+}
+
+.btn-primary{
+  background:var(--cyan);
+  color:#fff;
+  padding:8px 20px;
+  border-radius:6px;
+  text-decoration:none;
+}
+/* ================= BUTTON ================= */
+.btn-cyan{
+  background:var(--cyan);
+  color:#fff;
+  padding:10px 26px;
+  border-radius:8px;
+  text-decoration:none;
+  display:inline-block;
+}
+
+/* ===============================
+   CLEAN HERO SLIDER
+================================ */
+.hero-clean{
+  min-height:520px;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+}
+
+.hero-clean-overlay{
+  position:absolute;
+  inset:0;
+  background:rgba(255,255,255,.8);
+}
+
+.hero-clean-grid{
+  position:relative;
+  min-height:520px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  align-items:center;
+  gap:40px;
+}
+
+.hero-clean-text h1{
+  font-size:3rem;
+  line-height:1.2;
+}
+
+.hero-clean-text p{
+  margin:16px 0 24px;
+  max-width:520px;
+  color:#475569;
+}
+
+.hero-clean-media{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-clean-media img{
+  width: 100%;
+  max-width: 520px;       /* or 650px if you want bigger */
+  height: 320px;         /* ⭐ force same height */
+  object-fit: cover;     /* ⭐ crop instead of stretch */
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.18);
+}
+
+/* ===============================
+   STATISTICS COUNTER
+================================ */
+.stats-section{
+  background:#fff;
+  padding:70px 0;
+}
+
+.stats-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  text-align:center;
+  gap:40px;
+}
+
+.stat-number{
+  font-size:3rem;
+  font-weight:700;
+  color:var(--cyan);
+  margin-bottom:6px;
+}
+
+.stat-label{
+  font-size:1rem;
+  color:#0f172a;
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .stats-grid{
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+  }
+}
+
+@media(max-width:480px){
+  .stats-grid{
+    grid-template-columns:1fr;
+  }
+}
+
+/* ================= CLASSES (SCREENSHOT STYLE) ================= */
+.class-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.class-card{
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 14px 30px rgba(0,0,0,.08);
+  transition:all .35s ease;
+}
+
+.class-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 24px 45px rgba(6,182,212,.25);
+}
+
+.class-card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.class-body{
+  padding:20px;
+}
+
+.class-type{
+  font-size:.75rem;
+  color:var(--cyan);
+}
+
+.class-title{
+  font-size:1.05rem;
+  margin:6px 0;
+}
+
+.class-desc{
+  font-size:.85rem;
+  color:#64748b;
+  margin-bottom:12px;
+}
+
+.class-link{
+  font-size:.85rem;
+  color:var(--cyan-dark);
+  text-decoration:none;
+  font-weight:600;
+}
+
+/* ================= COURSE SLIDER ================= */
+.course-card{
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 18px 35px rgba(0,0,0,.08);
+  transition:all .35s ease;
+}
+
+.course-card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.course-body{
+  padding:20px;
+}
+
+.course-type{
+  font-size:.75rem;
+  color:var(--cyan);
+}
+
+.course-title{
+  font-size:1.05rem;
+  margin:6px 0;
+}
+
+.course-desc{
+  font-size:.85rem;
+  color:#64748b;
+}
+
+.course-slider .swiper-slide{
+  opacity: .75;          /* less faded */
+  transform: scale(.95); /* less shrink */
+  transition: all .45s ease;
+}
+
+.course-slider .swiper-slide-active{
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Instructor slider = NO fade */
+.instructor-slider .swiper-slide{
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* ================= WHY US ================= */
+.why-us{
+  background:#fff;
+}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:30px;
+  margin-top:40px;
+}
+
+.feature-box{
+  background:#f9fafb;
+  padding:30px;
+  border-radius:14px;
+  text-align:center;
+}
+
+.feature-icon{
+  font-size:2rem;
+  margin-bottom:14px;
+}
+
+.feature-box h3{
+  font-size:1.05rem;
+  margin-bottom:10px;
+}
+
+.feature-box p{
+  font-size:.85rem;
+  color:#64748b;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width:992px){
+  .hero-clean-grid{grid-template-columns:1fr}
+  .class-grid{grid-template-columns:1fr 1fr}
+  .features-grid{grid-template-columns:1fr 1fr}
+}
+
+@media(max-width:576px){
+  .class-grid,
+  .features-grid{grid-template-columns:1fr}
+}
+/* ===============================
+   INSTRUCTOR / COMMUNITY EXPERTS
+================================ */
+.instructor-section{
+  background:#fff;
+}
+
+.instructor-slider{
+  padding-bottom:60px;
+}
+
+.instructor-card{
+  text-align:center;
+  padding:20px;
+  transition:transform .35s ease;
+}
+
+.instructor-card:hover{
+  transform:translateY(-6px);
+}
+
+.instructor-avatar{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  object-fit:cover;
+  border:6px solid var(--cyan-soft);
+  margin-bottom:14px;
+  background:#fff;
+}
+
+.instructor-name{
+  font-size:1rem;
+  font-weight:600;
+  margin-bottom:6px;
+}
+
+.instructor-role{
+  font-size:.85rem;
+  color:#64748b;
+}
+
+/* Swiper arrows */
+.instructor-slider .swiper-button-next,
+.instructor-slider .swiper-button-prev{
+  color:var(--cyan);
+}
+/* ===============================
+   SPACING COMPACT OVERRIDES
+================================ */
+
+/* Reduce section vertical padding */
+.section {
+  padding: 50px 0 !important;
+}
+
+.stats-section {
+  padding: 45px 0 !important;
+}
+
+/* Reduce space below titles */
+.section-title {
+  margin-bottom: 30px !important;
+}
+
+/* Reduce hero height slightly */
+.hero-clean {
+  min-height: 440px !important;
+}
+
+.hero-clean-grid {
+  min-height: 440px !important;
+}
+
+/* Reduce bottom space in instructor slider */
+.instructor-slider {
+  padding-bottom: 30px !important;
+}
+
+/* Reduce gap inside feature grid */
+.features-grid {
+  margin-top: 25px !important;
+}
+
+/* Reduce card spacing */
+.class-grid,
+.features-grid {
+  gap: 24px !important;
+}
+
+/* Reduce stats gap */
+.stats-grid {
+  gap: 28px !important;
+}

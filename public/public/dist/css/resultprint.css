@@ -1,0 +1,167 @@
+/* ---------------------- GLOBAL ---------------------- */
+    @page { size: A4; margin: 12mm; }
+
+    body {
+        font-family: "Times New Roman", serif;
+        background: #f7f7f7;
+        padding: 20px;
+    }
+
+    .page {
+        width: 90%;
+        background: #fff;
+        border: 6px double #b9892e; /* gold frame */
+        padding: 25px 30px;
+        box-shadow: 0 0 8px rgba(0,0,0,.2);
+    }
+
+    h1, h2, h3, h4 {
+        margin: 0;
+        padding: 0;
+        font-family: "Georgia", serif;
+    }
+
+
+
+    /* ---------------------- HEADER ---------------------- */
+    .header-box {
+        text-align: center;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #b9892e;
+        margin-bottom: 20px;
+    }
+
+    .header-box img {
+        width: 110px;
+        margin-bottom: 10px;
+    }
+
+    .school-name {
+        font-size: 30px;
+        font-weight: bold;
+        color: #333;
+    }
+
+    .subtitle {
+        font-size: 18px;
+        font-style: italic;
+        color: #666;
+        margin-top: 5px;
+    }
+
+
+
+    /* ---------------------- SECTION TITLE ---------------------- */
+    .section-title {
+        font-size: 20px;
+        font-weight: bold;
+        color: #b9892e;
+        border-left: 5px solid #b9892e;
+        padding-left: 10px;
+        margin: 25px 0 10px;
+    }
+
+
+
+    /* ---------------------- INFO GRID ---------------------- */
+    .info-grid {
+        width: 100%;
+        margin-bottom: 10px;
+        border-collapse: collapse;
+    }
+
+    .info-grid td {
+        padding: 5px 0;
+        font-size: 16px;
+    }
+
+    .label {
+        font-weight: bold;
+        width: 22%;
+        color: #444;
+    }
+
+    .value {
+        border-bottom: 1px solid #444;
+        padding-bottom: 3px;
+    }
+
+
+
+    /* ---------------------- PHOTO ---------------------- */
+    .photo-box {
+        margin-top: 10px;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .photo-box img {
+        height: 110px;
+        width: 110px;
+        object-fit: cover;
+        border: 2px solid #b9892e;
+        border-radius: 8px;
+    }
+
+    .gender-text {
+        font-size: 16px;
+        margin-top: 5px;
+    }
+
+
+
+    /* ---------------------- TABLE ---------------------- */
+    table.marks-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+        font-size: 15px;
+    }
+
+    .marks-table th {
+        background: #f8e8c8;
+        border: 1px solid #b9892e;
+        padding: 8px;
+        font-weight: bold;
+    }
+
+    .marks-table td {
+        border: 1px solid #b9892e;
+        padding: 7px;
+        text-align: center;
+    }
+
+    .marks-table td:first-child {
+        text-align: left;
+        padding-left: 8px;
+    }
+
+    .pass { color: green; font-weight: bold; }
+    .fail { color: red; font-weight: bold; }
+
+
+
+    /* ---------------------- FOOTER ---------------------- */
+    .footer-box {
+        margin-top: 25px;
+        font-size: 15px;
+    }
+
+    .signature-box {
+        margin-top: 30px;
+        display: flex;
+        justify-content: flex-start;
+        gap: 30px;
+    }
+
+    .signature-line {
+        width: 220px;
+        border-bottom: 1px solid #000;
+        height: 25px;
+    }
+
+    @media print {
+        body { background: #fff; }
+        .page { box-shadow: none; }
+    }

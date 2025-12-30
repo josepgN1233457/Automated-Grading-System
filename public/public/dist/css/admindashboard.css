@@ -1,0 +1,127 @@
+body,
+.content-wrapper,
+.main-footer,
+.control-sidebar {
+    background: #f4f6f9 !important; /* AdminLTE grey */
+}
+
+/* Remove extra margin causing bottom black bar */
+.content-wrapper { min-height: calc(100vh - 50px); }
+
+
+/* =============================
+      BASE NEON CARD STYLE
+============================= */
+.dashboard-card {
+    border-radius: 18px;
+    padding: 18px;
+    background: #ffffff; /* white card */
+    position: relative;
+    border: 2px solid transparent;
+    transition: .3s ease;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-6px);
+}
+
+/* Card text */
+.dashboard-card .inner h3 {
+    font-weight: 800;
+    margin: 0;
+}
+
+.dashboard-card .inner p {
+    margin-top: 6px;
+    font-size: 15px;
+    opacity: .8;
+}
+
+/* Icon */
+.dashboard-card .icon {
+    position: absolute;
+    right: 12px;
+    top: 10px;
+    font-size: 55px;
+    opacity: .15;
+    transition: .25s ease;
+}
+
+.dashboard-card:hover .icon {
+    opacity: .32;
+    transform: scale(1.15);
+}
+
+/* View Details link */
+.small-box-footer {
+    display: block;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555 !important;
+}
+
+
+/* =============================
+     MULTI-COLOR NEON GLOWS
+============================= */
+.neon-blue {
+    border-color: #00eaff;
+    box-shadow: 0 0 10px rgba(0,234,255,0.35);
+}
+.neon-blue:hover {
+    box-shadow: 0 0 25px rgba(0,234,255,0.55);
+}
+.neon-blue .inner h3,
+.neon-blue .icon { color: #00cfff; }
+
+.neon-pink {
+    border-color: #ff4fa6;
+    box-shadow: 0 0 10px rgba(255,79,166,0.35);
+}
+.neon-pink:hover {
+    box-shadow: 0 0 25px rgba(255,79,166,0.55);
+}
+.neon-pink .inner h3,
+.neon-pink .icon { color: #ff4fa6; }
+
+.neon-green {
+    border-color: #00ff9e;
+    box-shadow: 0 0 10px rgba(0,255,158,0.35);
+}
+.neon-green:hover {
+    box-shadow: 0 0 25px rgba(0,255,158,0.55);
+}
+.neon-green .inner h3,
+.neon-green .icon { color: #00d98a; }
+
+.neon-orange {
+    border-color: #ffa135;
+    box-shadow: 0 0 10px rgba(255,161,53,0.35);
+}
+.neon-orange:hover {
+    box-shadow: 0 0 25px rgba(255,161,53,0.55);
+}
+.neon-orange .inner h3,
+.neon-orange .icon { color: #ff9a2e; }
+
+.neon-purple {
+    border-color: #c86bff;
+    box-shadow: 0 0 10px rgba(200,107,255,0.35);
+}
+.neon-purple:hover {
+    box-shadow: 0 0 25px rgba(200,107,255,0.55);
+}
+.neon-purple .inner h3,
+.neon-purple .icon { color: #b74cff; }
+
+.neon-yellow {
+    border-color: #fff95b;
+    box-shadow: 0 0 10px rgba(255,249,91,0.35);
+}
+.neon-yellow:hover {
+    box-shadow: 0 0 25px rgba(255,249,91,0.55);
+}
+.neon-yellow .inner h3,
+.neon-yellow .icon { color: #d6d343; }

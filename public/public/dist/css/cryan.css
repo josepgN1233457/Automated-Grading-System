@@ -1,0 +1,238 @@
+/* =====================================================
+   EduLaunch – CYAN Professional SaaS / LMS Theme
+   Style only – ZERO logic impact
+===================================================== */
+
+/* ---------- CYAN DESIGN SYSTEM ---------- */
+:root {
+  --cyan-main: #06b6d4;
+  --cyan-dark: #0891b2;
+  --cyan-soft: #67e8f9;
+  --cyan-glow: rgba(6,182,212,.35);
+
+  --bg-main: #f8fafc;
+  --bg-soft: #ecfeff;
+  --bg-card: rgba(255,255,255,.85);
+
+  --text-main: #022c22;
+  --text-muted: #475569;
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+
+  --shadow-soft: 0 12px 30px rgba(6,182,212,.15);
+  --shadow-strong: 0 35px 70px rgba(6,182,212,.25);
+}
+
+/* ---------- GLOBAL ---------- */
+body {
+  background:
+    radial-gradient(1200px 600px at 15% -10%, #cffafe, transparent),
+    radial-gradient(900px 500px at 90% 10%, #ecfeff, transparent),
+    var(--bg-main);
+  font-family: 'Poppins', system-ui, sans-serif;
+  color: var(--text-main);
+}
+
+/* ---------- HEADER (GLASS CYAN) ---------- */
+.site-header {
+  background: rgba(255,255,255,.8);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(6,182,212,.25);
+}
+
+.logo-text {
+  font-weight: 700;
+  background: linear-gradient(90deg, var(--cyan-main), var(--cyan-dark));
+
+  /* Standard */
+  background-clip: text;
+
+  /* WebKit (Chrome, Safari, Edge) */
+  -webkit-background-clip: text;
+
+  color: transparent;
+}
+
+.nav-list a {
+  position: relative;
+  font-weight: 500;
+}
+
+.nav-list a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg,var(--cyan-main),var(--cyan-soft));
+  transition: .3s ease;
+}
+
+.nav-list a:hover::after {
+  width: 100%;
+}
+
+/* ---------- HERO (CYAN PREMIUM) ---------- */
+.hero-slide {
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  background:
+    radial-gradient(900px 450px at 20% 20%, rgba(6,182,212,.35), transparent),
+    linear-gradient(120deg, rgba(2,44,34,.88), rgba(2,44,34,.6));
+}
+
+.hero-title {
+  font-size: clamp(3rem, 6vw, 4.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.hero-sub {
+  font-size: 1.15rem;
+  line-height: 1.9;
+  max-width: 560px;
+  color: #e6fffa;
+}
+
+/* ---------- CYAN CTA BUTTON ---------- */
+.btn-accent {
+  background: linear-gradient(135deg,var(--cyan-main),var(--cyan-dark));
+  padding: 16px 36px;
+  border-radius: 999px;
+  font-weight: 600;
+  box-shadow: var(--shadow-strong);
+  transition: .35s cubic-bezier(.4,0,.2,1);
+}
+
+.btn-accent:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 40px 80px var(--cyan-glow);
+}
+
+/* ---------- STATS (DASHBOARD STYLE) ---------- */
+.stats {
+  padding: 110px 0;
+}
+
+.stat {
+  background: linear-gradient(180deg,#ffffff,#ecfeff);
+  border-radius: var(--radius-md);
+  padding: 36px;
+  box-shadow: var(--shadow-soft);
+  position: relative;
+}
+
+.stat-value {
+  font-size: 2.6rem;
+  font-weight: 800;
+
+  background: linear-gradient(90deg, var(--brand-1), var(--brand-3));
+
+  /* Standard property */
+  background-clip: text;
+
+  /* WebKit fallback (Chrome, Safari, Edge) */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ---------- CATEGORIES ---------- */
+.category-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-soft);
+  transition: .4s cubic-bezier(.4,0,.2,1);
+}
+
+.category-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-strong);
+}
+
+/* ---------- WHY US ---------- */
+.feature-box {
+  background: var(--bg-card);
+  backdrop-filter: blur(6px);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  box-shadow: var(--shadow-soft);
+  transition: .3s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-strong);
+}
+
+.feature-icon {
+  font-size: 2.2rem;
+  margin-bottom: 14px;
+}
+
+/* ---------- COURSES ---------- */
+.course-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(8px);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: .4s cubic-bezier(.4,0,.2,1);
+}
+
+.course-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 45px 90px rgba(6,182,212,.35);
+}
+
+.course-card h3 {
+  font-weight: 600;
+}
+
+/* ---------- INSTRUCTORS ---------- */
+.instructor-card {
+  background: linear-gradient(180deg,#ffffff,#ecfeff);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  transition: .4s ease;
+}
+
+.instructor-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-strong);
+}
+
+.instructor-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  box-shadow: 0 12px 28px rgba(0,0,0,.15);
+}
+
+/* ---------- SECTION RHYTHM ---------- */
+section {
+  padding: 120px 0;
+}
+
+.section-head h2 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.section-head p {
+  color: var(--text-muted);
+  margin-top: 10px;
+}
